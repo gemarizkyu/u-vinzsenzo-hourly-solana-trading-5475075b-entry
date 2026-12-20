@@ -13,7 +13,7 @@ import { runBars, type BarsState, type Batch, type OrderInput } from "./vendor/m
 const MAX_SLIPPAGE_BPS = 150;
 const WEIGHT_CAP = 0.24;
 const TOP_K = 4;
-const ENTER_SCORE = 0.9;
+const ENTER_SCORE = 1.2;
 const INCUMBENT_BONUS = 0.7;
 const MIN_TRADE_FRACTION = 0.025;
 const HORIZONS: Array<[number, number]> = [
