@@ -22,7 +22,7 @@ is traded for real.
   the 24% per-asset weight cap, and total exposure scales with market
   breadth and the equal-weight index trend.
 - Orders are sent only when the target weight differs from the current
-  book by at least 0.6% of equity, sells before buys, so the 15 bps
+  book by at least 2.5% of equity, sells before buys, so the 15 bps
   round-trip cost is paid only for moves that matter.
 - Deterministic by construction: no clock, no randomness, no network, no
   model calls. The same bars always produce the same orders.
