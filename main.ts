@@ -14,8 +14,8 @@ const MAX_SLIPPAGE_BPS = 150;
 const WEIGHT_CAP = 0.24;
 const TOP_K = 4;
 const ENTER_SCORE = 0.55;
-const INCUMBENT_BONUS = 0.45;
-const MIN_TRADE_FRACTION = 0.006;
+const INCUMBENT_BONUS = 0.7;
+const MIN_TRADE_FRACTION = 0.025;
 const HORIZONS: Array<[number, number]> = [
   [6, 1.0],
   [12, 1.4],
